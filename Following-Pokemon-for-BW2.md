@@ -1,7 +1,11 @@
+
+
 # Installation
 
 After loading your BW2 rom into pokeweb, navigate to the `Following Pokemon` tab in the nav bar
 <img width="1009" height="45" alt="Screenshot 2026-10-11 at 12 40 11 PM" src="https://github.com/user-attachments/assets/b931806f-a0a9-47d8-9754-bad2dcd16d51" />
+
+Note: Follower feature is still in alpha and bug fixes are still regularly being pushed, you can update your rom's follower system by clicking the update button on the Follower page whenever updates are pushed
 
 
 Click `Install Followers System`
@@ -9,6 +13,7 @@ Click `Install Followers System`
 <img width="719" height="58" alt="Screenshot 2026-10-11 at 12 40 32 PM" src="https://github.com/user-attachments/assets/3be0fbbb-7041-40e5-9653-96f96e5b3bfc" />
 
 If all you are looking for is a rom with the default Following Pokemon built in, click Export Rom and you're done
+
 <img width="138" height="94" alt="Screenshot 2026-10-11 at 12 43 44 PM" src="https://github.com/user-attachments/assets/79c111aa-189b-42f5-ad32-d1fbb274daff" />
 
 # Customization
