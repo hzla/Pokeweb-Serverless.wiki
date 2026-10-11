@@ -50,7 +50,11 @@ If you notice the gaps between your ow sprite and the follower seems off, or the
 
 <img width="1035" height="276" alt="Screenshot 2026-10-11 at 12 57 40 PM" src="https://github.com/user-attachments/assets/9a163eae-567f-4f2c-a7ab-856fdded2b56" />
 
+## Known Issues
 
+Very large follower sprites can sometimes have the top of their sprite clip into buildings/terrain that are directly behind them.
+
+When transitioning from one map area to another (on foot, not via a warp), the follower can sometimes recall back into the ball before immediately being resummoned
 
 
 
