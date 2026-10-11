@@ -36,6 +36,15 @@ Similarly, you can have your followers give you a one time item gift depending o
 
 <img width="1091" height="688" alt="Screenshot 2026-10-11 at 12 47 33 PM" src="https://github.com/user-attachments/assets/0d5e55f4-c44c-4cc8-8377-4c55382472f7" />
 
+## Graphics
+
+If you notice the gaps between your ow sprite and the follower seems off, or the positioning of your ow sprite on the follower while riding seems off, you can edit the positioning of the follower/player by clicking the teal `Prepare Asset Workspace` button.
+<img width="1057" height="681" alt="Screenshot 2026-10-11 at 12 56 45 PM" src="https://github.com/user-attachments/assets/24cdbcb8-147b-44fe-a386-de4408144937" />
+
+<img width="1053" height="367" alt="Screenshot 2026-10-11 at 12 57 00 PM" src="https://github.com/user-attachments/assets/53afd596-463e-4b7e-bc54-2223dc3a1bf2" />
+
+<img width="1035" height="276" alt="Screenshot 2026-10-11 at 12 57 40 PM" src="https://github.com/user-attachments/assets/9a163eae-567f-4f2c-a7ab-856fdded2b56" />
+
 
 
 
