@@ -2,13 +2,15 @@
 
 ## How it Works
 
-Before editing abilities, it may be helpful to know how abilities work in game and how this editor works. There is an ability table in the game that tells the game during which parts of battle, which abilities the game should check for. If the checked ability is present in battle, the game triggers its effects. 
+Before editing abilities, it helps to understand how they work in battle. The game uses an event system: events occur when a Pokémon enters battle, damage is calculated, a turn ends, and at other points. An ability’s handlers tell the game which events it responds to. Those handlers check whether their requirements are met before applying an effect.
 
-The pokeweb breaks every ability in gen 5 apart into "primitives" and "conditions" and also provides a collection of primitives needed to make simpler gen 6-9 abilities that don't require major game engine changes. Primitives are parts of ability effects like an attack multiplier primitive or a damage reduction primitive. Conditions are things that need to be true for the effect of an ability to happen. 
+Pokeweb lets you build abilities from reusable effects and conditions. Effects include things like stat multipliers, healing, status effects, and stat-stage changes. Conditions describe requirements such as weather, remaining HP, or Pokémon type. 
 
-You are then able to reuse parts of existing abilities, fine tune the numbers, types, status effects, weathers, (basically anything that can be represented cleanly as a number or an ID) and put them back together to form new abilities. 
+You can import templates based on supported Gen 5 abilities and a selection of Gen 6–9 abilities. Some templates use individual primitives; others reuse native ability handlers with adjustable parameters. 
 
-To start, click "Add Ability" or click an existing ability to edit it.
+You can combine effects and adjust the numbers, types, statuses, weather, and other parameters exposed by their controls. All edited abilities run through one shared module installed in the ROM.
+
+To start, click Add ability, or select an existing ability. Import Effect Template adds a template’s effects and conditions to your current draft. Adjust the controls, then apply your changes.
 
 ## Example
 
