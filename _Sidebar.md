@@ -7,6 +7,7 @@
     * [Personal](Pokemon-Personal)
     * [Learnsets](Pokemon-Learnsets)
     * [Evolutions](Pokemon-Evolutions)
+    * [Abilities](Pokemon-Abilities)
     * [Sprites and Animations](Pokemon-Sprites-and-Animations)
   * [Trainers](Trainers)
   * [Battle Facilities](Battle-Facilities)
