@@ -10,6 +10,7 @@
     * [Abilities](Pokemon-Abilities)
     * [Sprites and Animations](Pokemon-Sprites-and-Animations)
   * [Trainers](Trainers)
+    * [Trainer Customization](Trainer-Customization)
   * [Battle Facilities](Battle-Facilities)
   * [Encounters](Encounters)
   * Moves
